@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      table {
+        border-collapse: collapse; /* gộp viền lại, không bị đôi */
+        width: 400px;
+      }
+      table tr:first-child {
+        background-color: rgb(79, 155, 221) !important;
+      }
+      table tr:nth-child(even) {
+        background-color: rgb(73, 51, 22);
+      }
+      table tr:nth-child(odd) {
+        background-color: rgb(171, 154, 131);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <table class="table" border="1">
+        <tr>
+          <th>tên</th>
+          <th>tuổi</th>
+          <th>Địa chỉ</th>
+        </tr>
+        <tr>
+          <td>Nguyễn văn a</td>
+          <td>30</td>
+          <td>ha nội</td>
+        </tr>
+        <tr>
+          <td>Nguyễn văn b</td>
+          <td>20</td>
+          <td>nội bài</td>
+        </tr>
+        <tr>
+          <td>Nguyễn văn c</td>
+          <td>30</td>
+          <td>ha nội</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

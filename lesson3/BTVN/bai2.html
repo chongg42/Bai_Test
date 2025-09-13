@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tooltip Example</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+
+      .container {
+        background: #dfefff;
+        padding: 20px;
+        width: 600px;
+        border: 1px solid #ccc;
+      }
+
+      .message {
+        background: #f8caca;
+        padding: 15px;
+        border: 1px solid #d88;
+        margin-bottom: 20px;
+      }
+
+      .btn {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        color: #fff;
+        font-weight: bold;
+        cursor: pointer;
+        margin-right: 10px;
+        position: relative;
+      }
+
+      .delete {
+        background: #e6007e;
+      }
+
+      .keep {
+        background: #0094e6;
+      }
+
+      .content {
+        position: absolute;
+        left: -30px;
+        top: -76px;
+        background: #b2ebf2;
+        color: #000;
+        padding: 10px;
+        border-radius: 4px;
+        width: 160px;
+        text-align: center;
+        font-size: 14px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        border: 2px solid #4db6ac;
+        z-index: 1;
+        display: none;
+      }
+
+      .content::before {
+        content: "";
+        position: absolute;
+        left: 64px;
+        top: 38px;
+        transform: rotate(76deg);
+        border-width: 15px;
+        border-style: solid;
+        border-color: transparent transparent #b2ebf2 transparent;
+        z-index: 1;
+      }
+      .delete:hover::after {
+        content: "";
+        position: absolute;
+        left: 34px;
+        top: -43px;
+        transform: rotate(76deg);
+        border-width: 19px;
+        border-style: solid;
+        border-color: transparent transparent #4db6ac transparent;
+        z-index: 0;
+      }
+      .delete:hover .content {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="message">
+        Lorem Ipsum is simply dummy text of the printing and typesetting
+        industry. Lorem Ipsum has been the industry's standard dummy text ever
+        since the 1500s, when an unknown printer took a galley of type and
+        scrambled it to make a type specimen book.
+      </div>
+
+      <button class="btn delete">
+        Delete
+        <div class="content">Có không giữ, xóa đừng tiếc</div>
+      </button>
+      <button class="btn keep">Keep</button>
+    </div>
+  </body>
+</html>

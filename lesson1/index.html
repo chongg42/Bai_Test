@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tin Tức Nóng Hổi 24/7</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome (icons) -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background: #0a0a0f;
+        color: white;
+        overflow-x: hidden;
+      }
+
+      /* --- HERO SECTION --- */
+      .hero {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #fff;
+      }
+
+      .hero video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -2;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(
+          45deg,
+          rgba(30, 144, 255, 0.6),
+          rgba(75, 0, 130, 0.7)
+        );
+        z-index: -1;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        text-shadow: 0 0 15px #1e90ff, 0 0 30px #ff69b4;
+        animation: glow 2s infinite alternate;
+      }
+
+      @keyframes glow {
+        from {
+          text-shadow: 0 0 15px #1e90ff;
+        }
+        to {
+          text-shadow: 0 0 30px #ff69b4;
+        }
+      }
+
+      /* --- NEWS GRID --- */
+      .news-card {
+        background: rgba(20, 20, 40, 0.8);
+        border: none;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+      }
+      .news-card:hover {
+        transform: perspective(600px) rotateY(5deg) scale(1.03);
+        box-shadow: 0 0 25px #1e90ff;
+      }
+      .news-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      /* --- SIDEBAR --- */
+      .sidebar {
+        background: rgba(30, 30, 50, 0.9);
+        padding: 20px;
+        border-radius: 10px;
+      }
+      .trending li {
+        margin: 10px 0;
+        list-style: none;
+        font-weight: bold;
+        color: #ffd700;
+      }
+
+      /* --- CTA FOOTER --- */
+      footer {
+        background: #111;
+        padding: 40px;
+        text-align: center;
+      }
+      .cta-btn {
+        background: linear-gradient(90deg, #ffd700, #ff69b4);
+        border: none;
+        padding: 15px 30px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        border-radius: 30px;
+        color: #000;
+        text-shadow: 0 0 5px #fff;
+        transition: transform 0.3s ease;
+      }
+      .cta-btn:hover {
+        transform: scale(1.1);
+      }
+
+      /* --- PARTICLES BACKGROUND --- */
+      #particles-js {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -5;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Particles background -->
+    <div id="particles-js"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <video autoplay muted loop>
+        <source
+          src="https://cdn.pixabay.com/vimeo/461421832/city-46744.mp4?width=640&hash=8c0d46f92d"
+          type="video/mp4"
+        />
+      </video>
+      <div class="container">
+        <h1>🔥 Cập Nhật Thời Sự Ngay Lập Tức</h1>
+        <p class="lead mt-3">Tin tức nóng hổi 24/7 • Nhanh chóng • Chính xác</p>
+      </div>
+    </section>
+
+    <!-- NEWS GRID + SIDEBAR -->
+    <div class="container my-5">
+      <div class="row">
+        <!-- News Grid -->
+        <div class="col-lg-8">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card news-card">
+                <img
+                  src="https://source.unsplash.com/400x300/?protest"
+                  alt="tin"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Biểu tình lớn tại thủ đô</h5>
+                  <p class="card-text">
+                    Người dân xuống đường yêu cầu cải cách chính sách kinh tế...
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card news-card">
+                <img
+                  src="https://source.unsplash.com/400x300/?technology"
+                  alt="tin"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Công nghệ AI bùng nổ</h5>
+                  <p class="card-text">
+                    Hàng loạt ứng dụng AI ra mắt, thay đổi thói quen hàng
+                    ngày...
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Sidebar -->
+        <div class="col-lg-4 mt-4 mt-lg-0">
+          <div class="sidebar">
+            <input
+              type="text"
+              class="form-control mb-3"
+              placeholder="Tìm kiếm..."
+            />
+            <h5>🔥 Xu hướng</h5>
+            <ul class="trending">
+              <li>#AI</li>
+              <li>#BiếnĐổiKhíHậu</li>
+              <li>#BầuCử2025</li>
+              <li>#ThểThao</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA FOOTER -->
+    <footer>
+      <h3>Không bỏ lỡ bất kỳ tin tức nào</h3>
+      <button class="cta-btn mt-3">Đăng Ký Nhận Tin</button>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Particles.js config -->
+    <script>
+      particlesJS("particles-js", {
+        particles: {
+          number: { value: 100 },
+          size: { value: 3 },
+          move: { speed: 2 },
+          line_linked: { enable: false },
+          opacity: { value: 0.6 },
+          color: { value: "#1E90FF" },
+        },
+      });
+    </script>
+  </body>
+</html>
